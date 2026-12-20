@@ -1,0 +1,21 @@
+Origin: badrob0t
+Label: badrob0t
+Suite: stable
+Version: 1.0
+Codename: ios6
+Architectures: iphoneos-arm
+Components: main
+Description: OS Experience6
+Date: Sun, 20 Dec 2026 14:13:52 GMT
+MD5Sum:
+ 5b5191bbf9ed57e1c6cd462a55caa397 522 Packages
+ 80be89e756ad80c06d44aa4bfbda8281 388 Packages.gz
+ f23e432f1ddb06034daf42563a53b463 427 Packages.bz2
+SHA1:
+ 614c5fcf6859aac9db0241eb93ded916e39d1ff5 522 Packages
+ 1fa771940072bcee0f70d70145547bb8ec0a65d3 388 Packages.gz
+ 187676b99ee7e0b19f75900b126e6e8f683d3dad 427 Packages.bz2
+SHA256:
+ ce97e5c3a57cfde558e89fcda13e8de3526aeeac24d3d13dc036a79812380bc3 522 Packages
+ 9beefeaa4afb88a935890a51f0d26fedfb34806be0d5a3246cb8ed119c790f96 388 Packages.gz
+ 25ca6f1f2795226eb6f8d2fc416f2471452deee55f5725d01096e76787b1836d 427 Packages.bz2
