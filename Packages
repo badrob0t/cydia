@@ -1,15 +1,17 @@
-Package: com.eswick.osexperience
+Package: io.github.badrob0t.osexperience6
+Conflicts: com.eswick.osexperience
+Replaces: com.eswick.osexperience
 Name: OS Experience6
 Depends: mobilesubstrate, preferenceloader, firmware (>= 6.1), firmware (<< 6.2)
-Version: 1.0.7-1
+Version: 1.0.7-2
 Architecture: iphoneos-arm
 Description: Windowed multitasking for iPad on iOS 6.1.x.
 Maintainer: badrob0t
 Author: Evan Swick
 Section: Tweaks
-Filename: debs/OSExperience6_1.0.7-1_iphoneos-arm.deb
-Size: 125574
-MD5sum: 496b39dcd0188277a4dac65ca745024e
-SHA1: d62f02a3da86ba3ae6f3c9b9c77ba403e5e29776
-SHA256: a9116c356978b4afae49d3ee881fec1400c8c399b1e97128c067e09ca71c2d46
+Filename: debs/OSExperience6_1.0.7-2_iphoneos-arm.deb
+Size: 125616
+MD5sum: 2cd9779dcdd506260c7ea549857f6064
+SHA1: 1af16b224d19bd40cbaafdf65f1d949351b3cd6a
+SHA256: 81861f0287c9bca900fa18c0ee78890f8e670b987213c9a4ca6734cc9651e878
 

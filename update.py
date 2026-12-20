@@ -12,6 +12,9 @@ def digest(data, algorithm):
 packages = []
 seen = set()
 for deb in sorted((root/'debs').glob('*.deb')):
+    # Keep old download links working without indexing the BigBoss ID.
+    if deb.name == 'OSExperience6_1.0.7-1_iphoneos-arm.deb':
+        continue
     control = subprocess.check_output(['dpkg-deb', '-f', str(deb)], text=True).rstrip()
     fields = Parser().parsestr(control)
     key = tuple(fields[k] for k in ('Package','Version','Architecture'))
